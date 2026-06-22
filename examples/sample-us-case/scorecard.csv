@@ -1,0 +1,2 @@
+﻿opportunity_id,keyword,target_customer,problem,demand_score,competition_score,margin_score,differentiation_score,risk_control_score,total_score_100,recommendation,reasoning
+opp-001,bento lunch box,office workers,leaking and hard cleaning,4,3,5,4,3,79,test,需求稳定，毛利空间可看，但需要在密封和清洁体验上做差异化

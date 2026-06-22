@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Amazon NA 竞品分析"
+  short_description: "分析 Amazon US 竞品、ASIN、评论痛点和差异化机会。"
+  default_prompt: "Use $amazon-na-competitor-analysis 分析一个 Amazon US 关键词和 ASIN 列表，整理竞品表、痛点和差异化机会。"

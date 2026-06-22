@@ -1,0 +1,32 @@
+# Secrets and local config
+.env
+.env.*
+*.secret
+secrets/
+
+# Python cache and test cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Local temp and generated scratch files
+tmp/
+temp/
+.cache/
+browser-captures/
+
+# Raw research media can be large; keep structured CSV/MD reports instead.
+cases/**/raw/
+cases/**/screenshots/
+cases/**/*.png
+cases/**/*.jpg
+cases/**/*.jpeg
+cases/**/*.webp
+cases/**/*.mp4
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp

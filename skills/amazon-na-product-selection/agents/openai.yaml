@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Amazon NA 选品判断"
+  short_description: "用 Amazon 竞品和 1688 成本做北美选品评分。"
+  default_prompt: "Use $amazon-na-product-selection 根据竞品数据和 1688 成本给 Amazon US 选品机会评分，并判断 pass、watch、test 或 proceed。"
