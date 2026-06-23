@@ -10,7 +10,8 @@ $RepoRoot = Resolve-Path -LiteralPath (Join-Path $PSScriptRoot "..")
 $SourceRoot = Join-Path $RepoRoot "skills"
 $SkillNames = @(
     "amazon-na-competitor-analysis",
-    "amazon-na-product-selection"
+    "amazon-na-product-selection",
+    "seller-sprite-handbag-research"
 )
 
 if (-not (Test-Path -LiteralPath $SourceRoot)) {

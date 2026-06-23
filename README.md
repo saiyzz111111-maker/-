@@ -6,10 +6,13 @@
 
 - `skills/amazon-na-competitor-analysis`: Amazon US 竞品、ASIN、评论痛点、Listing 角度分析。
 - `skills/amazon-na-product-selection`: 结合竞品数据和 1688/供应链成本做选品评分。
+- `skills/seller-sprite-handbag-research`: 使用卖家精灵插件数据做 Amazon US 包包类目、关键词、竞品和机会评分。
 - `shared/templates`: CSV 模板。
 - `shared/references`: 研究流程和字段说明。
 - `scripts/score_opportunities.py`: 给选品机会表计算 100 分评分和建议。
+- `scripts/score_handbag_opportunities.py`: 给卖家精灵包包机会表计算评分和建议。
 - `scripts/render_case_report.py`: 从案例 CSV 生成 Markdown 报告。
+- `scripts/render_sellersprite_handbag_report.py`: 从卖家精灵包包调研 CSV 生成 Markdown 报告。
 - `examples/sample-us-case`: 示例美国站案例。
 - `cases`: 你的真实案例目录，建议每个机会一个子目录。
 
@@ -41,6 +44,10 @@
 用 $amazon-na-product-selection 根据 examples/sample-us-case 的数据判断这个机会是 pass、watch、test 还是 proceed。
 ```
 
+```text
+用 $seller-sprite-handbag-research 根据卖家精灵插件数据整理 Amazon US 包包类目大盘、关键词、竞品和机会评分。
+```
+
 ## 跑示例脚本
 
 如果系统 `python` 可用：
@@ -48,6 +55,8 @@
 ```powershell
 python .\scripts\score_opportunities.py --input .\examples\sample-us-case\product-opportunities.csv --output .\examples\sample-us-case\scorecard.csv
 python .\scripts\render_case_report.py --case .\examples\sample-us-case --output .\examples\sample-us-case\report.md
+python .\scripts\score_handbag_opportunities.py --input .\examples\sample-sellersprite-handbag-case\handbag-opportunities.csv --output .\examples\sample-sellersprite-handbag-case\handbag-opportunity-scorecard.csv
+python .\scripts\render_sellersprite_handbag_report.py --case .\examples\sample-sellersprite-handbag-case --output .\examples\sample-sellersprite-handbag-case\report.md
 ```
 
 如果是在 Codex 桌面环境里，普通 `python` 不可用时，可以改用 Codex 内置 Python 路径运行。

@@ -1,0 +1,4 @@
+interface:
+  display_name: "卖家精灵包包调研"
+  short_description: "用卖家精灵数据做 Amazon US 包包类目、关键词和竞品调研。"
+  default_prompt: "Use $seller-sprite-handbag-research 根据卖家精灵插件数据整理 Amazon US 包包类目大盘、关键词、竞品和机会评分。"

@@ -1,0 +1,3 @@
+﻿opportunity_id,category,keyword,demand_score,competition_score,profit_score,differentiation_score,risk_score,total_score_100,recommendation,reasoning,data_gaps
+bag-001,Crossbody Bags,small crossbody purse,4,3,5,4,3,79,test,需求稳定，价格带适中，可从拉链、五金和容量真实性做差异化,1688 成本和真实退货率待确认
+bag-002,Totes,travel tote bag,4,2,4,4,3,70,test,需求强但竞品评论门槛较高，可从结构支撑和旅行场景做差异化,FBA 体积重和面料成本待确认
